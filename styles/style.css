@@ -1,0 +1,166 @@
+.page {
+  /* 1.1 Agregar un envoltorio de página */
+  min-width: 1100px; /* 1.1 Ancho minimo de 1100px*/
+  max-width: 1600px; /* 1.1 Ancho maximo de 1600px*/
+  margin: 0 auto; /* 1.1 Bloque centrado */
+  /* 1.2 Configuración de la fuente */
+  font-family: "Arial", sans-serif; /* 1.2 Fuente principal */
+  font-size: 16px; /* 1.2 Tamaño de fuente */
+  line-height: 20px; /* 1.2 Altura de linea */
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  min-height: 720px;
+  max-height: 800px;
+  padding: 30px 80px 40px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.nav {
+  /* 2. Encabezado */
+  display: flex; /* 2.1 Activamos Flexbox */
+  justify-content: space-between; /* 2.1 Distribucion de elementos a cada lateral */
+}
+
+.nav__logo {
+  height: 80px; /* 2.1 Alto de la imagen */
+  width: 58px; /* 2.1 Ancho de la imagen */
+}
+
+.nav__links {
+  display: flex; /* 2.1 Activamos Flexbox */
+  column-gap: 20px; /* 2.1 Separacion entre items */
+  list-style-type: none; /* 2.1 Eliminamos el marcador-viñeta de la lista */
+  padding: 0px; /* 2.1 Eliminamos el margen de la lista */
+  margin: 8px 0 0;
+}
+
+.nav__link {
+  color: #000000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.header__content {
+  display: flex; /* 2.1 Activamos Flexbox */
+  justify-content: space-between; /* 2.3 Distribucion de elementos a cada lateral */
+}
+
+.header__title {
+  font-size: 62px; /* 2.2 Tamaño de fuente */
+  line-height: 76px; /* 2.2 Altura de linea */
+  font-weight: 500; /* 2.2 Semi-negrita */
+  margin-top: 128px; /* 2.2 Margen superior de 128px Titulo */
+  margin-bottom: 0px; /* 2.2 Porque los margenes no colapsan en flxbox */
+  max-width: 635px; /* 1.1 Ancho maximo de 635px*/
+}
+
+.header__description {
+  margin-top: 32px; /* 2.2 Margen superior de 32px descripcion */
+  font-size: 20px; /* 2.2 Tamaño de fuente */
+  line-height: 30px; /* 2.2 Altura de linea */
+  margin-bottom: 0px; /* 2.2- Porque los margenes no colapsan en flxbox */
+  max-width: 515px; /* 2.1 Ancho maximo de 515px*/
+}
+
+.header__image {
+  max-width: 636px; /* 2.3 Hancho maximo de 636px*/
+}
+
+.header__footer {
+  margin-top: auto;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  box-sizing: border-box;
+}
+
+.header__link {
+  color: #2f80ed;
+  text-decoration: none;
+}
+
+.header__address {
+  margin: 0;
+  color: #838383;
+}
+
+.content {
+}
+
+.staff {
+  padding-top: 68px; /* X- Añadimos padding superior (Coincide con los otros paddin) */
+  padding-bottom: 128; /* X- Añadimos padding inferior (Coincide con los otros paddin) */
+  background-image: url("../images/staff_picks_background.jpg"); /* P2-1.2 Seleccionamos la imagen de fondo */
+  background-size: cover; /* P2-1.2 La imagen cubre todo el espacio*/
+  background-position: center; /* P2-1.2 Centramos la imagen*/
+}
+
+.staff__title {
+  text-align: center; /* X- Centrar Texto */
+  color: #ffffff; /* P2-0 Fuente color blanco */
+  font-size: 40px; /* X- Tamaño de la fuente */
+  font-weight: 400; /* X- Semi-negrita */
+  line-height: 46px; /* X- Establebecemos una altura que copincida con el resto del brief */
+  margin: 0px; /* X- Quitamos los margenes por defecto */
+}
+
+.staff__subtitle {
+  margin: 0px; /* X- Elimina los margenes por defecto */
+  margin-bottom: 68px; /* P2-0 Margen inferior de 68px */
+  text-align: center; /* X- Centrar Texto */
+  color: #ffffff; /* P2-0 Fuente color blanco */
+  font-size: 20px; /* X- Tamaño de la fuente */
+  line-height: 28px; /* X- Establebecemos una altura que copincida con el resto del brief */
+}
+
+.staff__cards {
+  max-width: 760px; /*P2-1.1 Ancho maximo */
+  margin: 0 auto; /* P2-1 Centramos el borde con margin (Como lo dice el Brief) (Y quitamos el margen superior e inferior como lo dice la correccion)*/
+  display: flex; /* P2-1.1 Activamos Flexbox */
+  flex-wrap: wrap; /* P2-1.1 Activamos saltos de linea, si los bloques no caben en su linea*/
+  justify-content: center; /* Centramos las tarjetas */
+  gap: 40px; /* P2-1.1 Separacion 40px entre items horizontal y vertical */
+  list-style-type: none; /* P2-1.1 Eliminamos el marcador-viñeta de la lista */
+  padding-left: 0px; /* P2-1.1 Eliminamos Padding izquierdo del elemento <ul> */
+}
+
+.card {
+  width: 360px; /* P2-1.1 Ancho de la tarjeta */
+  height: 420px; /*P2-1.1 Alto de la tarjeta */
+  background-color: #ffffff; /*P2-0Fondo de las tarjetas*/
+  box-sizing: border-box; /* X- Evita que el padding se salga del contenedor */
+  border-radius: 2%; /* Redondeo de las tarjetas */
+}
+
+.card__content {
+  padding: 30px; /* Retroalimentacion revision*/
+  height: 100%; /* X- Altura maxima 100% contenedor */
+  display: flex; /* X-Activamos flexbox */
+  flex-direction: column; /* X- Cambia la direccion del texto de Fila a columna */
+  box-sizing: border-box; /* X- Evita que el padding se salga del contenedor */
+}
+
+.card__title {
+  font-size: 20px; /* X- Establecemos un tamaño fuente, porque asi lo pide la correccion automatica */
+  line-height: 28px; /* X- Establecemos una altura fuente, porque asi lo pide la correccion automatica */
+  margin: 0px; /* X- Quita el margen por defecto (Aunque estos valores los defina en .page)*/
+}
+
+.card__text {
+  font-size: 16px; /* X- Establecemos un tamaño fuente, porque asi lo pide la correccion automatica (Aunque estos valores los defina en .page)*/
+  line-height: 20px; /* X- Establecemos una altura fuente, porque asi lo pide la correccion automatica (Aunque estos valores los defina en .page)*/
+  margin: 0px; /* X- Quita el margen por defecto (Aunque estos valores los defina en .page)*/
+}
+
+.card__footer {
+  font-size: 14px; /* X- Establecemos un tamaño fuente, porque asi lo pide la correccion automatica (Aunque estos valores los defina en .page)*/
+  line-height: 18px; /* X- Establecemos una altura fuente, porque asi lo pide la correccion automatica (Aunque estos valores los defina en .page)*/
+  margin-top: auto 0px 0px; /* P2-1.1 Organizamos el el contenido del pie de pagina (Y quitamos los margenes por defecto del resto, como lo indica la correccion automatica)*/
+  color: #838383; /* Retroalimentacion revision (Coincide con el header__address)*/
+}
