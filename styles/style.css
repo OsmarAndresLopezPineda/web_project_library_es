@@ -99,7 +99,7 @@
   padding-bottom: 148px; /* X- Añadimos padding inferior (Cambio 128px --> ) */
   background-image: url("../images/staff_picks_background.jpg"); /* P2-1.2 Seleccionamos la imagen de fondo */
   background-size: cover; /* P2-1.2 La imagen cubre todo el espacio*/
-  background-position: auto; /* P2-1.2 Centramos la imagen*/
+  background-position: center bottom; /* P2-1.2 Centramos la imagen*/
   background-repeat: no-repeat; /* P2-1.2 Evitamos que se repita el fondo*/
 }
 
@@ -158,4 +158,134 @@
   font-size: 14px; /* X- Establecemos un tamaño fuente, porque asi lo pide la correccion automatica (Correcto)*/
   margin-top: auto; /* P2-1.1 Organizamos el el contenido del pie de pagina */
   color: #838383; /* Retroalimentacion revision (Coincide con el header__address)*/
+}
+/* Sprint 3-Parte 2-Seccion de Eventos */
+.events {
+  padding: 100px 0 120px 80px;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  box-sizing: border-box;
+  background-color: #f2f2f2;
+}
+
+.events__content {
+  flex-basis: 580px;
+}
+
+.events__heading {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 30px;
+  margin: 0;
+}
+
+.events__title {
+  font-size: 44px;
+  font-weight: 500;
+  line-height: 52px;
+  margin: 32px 0 0;
+}
+
+.events__info-section {
+  margin-top: 32px;
+}
+
+.event-info__item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.event-info__icon {
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-right: 12px;
+  width: 24px;
+  height: 24px;
+}
+
+.event-info__text {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 30px;
+  margin: 0;
+}
+
+.events__description {
+  margin: 40px 0 60px;
+}
+
+.events__more {
+  color: #2f80ed;
+  text-decoration: none;
+}
+
+.events__cover {
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 780px;
+  max-width: 780px;
+  position: relative;
+}
+
+/* <!-- S3-P2-1.2: Selector correspondiente a events__image (Descvomentado)*/
+.events__image {
+  max-width: 100%;
+}
+/* <!-- S3-P2-1.3: Selector correspondiente a epersons (Descomentado)*/
+.person {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+/* S3-P2-1.6: Valores correctos para Top en la clase person_name_feynman*/
+.person_name_feynman {
+  top: -30px; /* Distancia superior del nombre con respecto al brief*/
+  left: 319px; /* Distancia izquierda del nombre con respecto al brief*/
+}
+/* S3-P2-1.7: Valores correctos para Top en la clase person_name_burbidge*/
+.person_name_burbidge {
+  top: 96px; /* Distancia superior del nombre con respecto al brief*/
+  right: 125px; /* Distancia derecha del nombre con respecto al brief*/
+}
+/* S3-P2-1.7: Valores correctos para Top en la clase person_name_cannon*/
+.person_name_cannon {
+  bottom: 18px; /* Distancia inferior del nombre con respecto al brief*/
+  right: 216px; /* Distancia derecha del nombre con respecto al brief*/
+}
+/* S3-P2-1.7: Valores correctos para Top en la clase person_name_mitchell*/
+.person_name_mitchell {
+  bottom: 82px; /* Distancia inferior del nombre con respecto al brief*/
+  left: 142px; /* Distancia izquierda del nombre con respecto al brief*/
+}
+/* S3-P2-1.7: Valores correctos para Top en la clase person_name_mitchell*/
+.person_name_tarter {
+  top: 79px; /* Distancia superior del nombre con respecto al brief*/
+  left: 159px; /* Distancia izquierda del nombre con respecto al brief*/
+}
+/* S3-P2-1.5: Descomentar selectores */
+.person__image {
+  max-width: 100%;
+}
+/* S3-P2-1.5: Descomentar selectores */
+.person__image_size_l {
+  width: 140px;
+}
+/* S3-P2-1.5: Descomentar selectores */
+.person__image_size_m {
+  width: 100px;
+}
+/* S3-P2-1.5: Descomentar selectores */
+.person__image_size_s {
+  width: 80px;
+}
+/* S3-P2-1.4: Agrega un nuevo parrafo */
+.person__caption {
+  text-align: center;
+  font-size: 14px;
+  margin: 0;
 }
