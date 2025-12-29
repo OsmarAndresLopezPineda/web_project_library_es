@@ -91,11 +91,12 @@
 }
 
 .content {
+  /* No indicado en el brief */
 }
 
 .staff {
-  padding-top: 68px; /* X- Añadimos padding superior (Coincide con los otros paddin) */
-  padding-bottom: 128; /* X- Añadimos padding inferior (Coincide con los otros paddin) */
+  /* padding-top: 68px; /* X- Añadimos padding superior (Coincide con los otros paddin) */
+  /* padding-bottom: 128; /* X- Añadimos padding inferior (Coincide con los otros paddin) */
   background-image: url("../images/staff_picks_background.jpg"); /* P2-1.2 Seleccionamos la imagen de fondo */
   background-size: cover; /* P2-1.2 La imagen cubre todo el espacio*/
   background-position: center; /* P2-1.2 Centramos la imagen*/
@@ -104,19 +105,19 @@
 .staff__title {
   text-align: center; /* X- Centrar Texto */
   color: #ffffff; /* P2-0 Fuente color blanco */
-  font-size: 40px; /* X- Tamaño de la fuente */
+  /* font-size: 40px; /* X- Tamaño de la fuente */
   font-weight: 400; /* X- Semi-negrita */
-  line-height: 46px; /* X- Establebecemos una altura que copincida con el resto del brief */
-  margin: 0px; /* X- Quitamos los margenes por defecto */
+  /* line-height: 46px; /* X- Establebecemos una altura que copincida con el resto del brief */
+  margin: 0; /* X- Quitamos los margenes por defecto */
 }
 
 .staff__subtitle {
-  margin: 0px; /* X- Elimina los margenes por defecto */
+  margin: 0; /* X- Elimina los margenes por defecto */
   margin-bottom: 68px; /* P2-0 Margen inferior de 68px */
   text-align: center; /* X- Centrar Texto */
   color: #ffffff; /* P2-0 Fuente color blanco */
   font-size: 20px; /* X- Tamaño de la fuente */
-  line-height: 28px; /* X- Establebecemos una altura que copincida con el resto del brief */
+  /* line-height: 28px; /* X- Establebecemos una altura que copincida con el resto del brief */
 }
 
 .staff__cards {
@@ -127,7 +128,7 @@
   justify-content: center; /* Centramos las tarjetas */
   gap: 40px; /* P2-1.1 Separacion 40px entre items horizontal y vertical */
   list-style-type: none; /* P2-1.1 Eliminamos el marcador-viñeta de la lista */
-  padding-left: 0px; /* P2-1.1 Eliminamos Padding izquierdo del elemento <ul> */
+  padding-left: 0; /* P2-1.1 Eliminamos Padding izquierdo del elemento <ul> */
 }
 
 .card {
@@ -135,7 +136,8 @@
   height: 420px; /*P2-1.1 Alto de la tarjeta */
   background-color: #ffffff; /*P2-0Fondo de las tarjetas*/
   box-sizing: border-box; /* X- Evita que el padding se salga del contenedor */
-  border-radius: 2%; /* Redondeo de las tarjetas */
+  /* border-radius: 2%; /* Comentario profesor- Redondeo de las tarjetas */
+  padding: 0; /* X- Eliminamos el padding por defecto */
 }
 
 .card__content {
@@ -148,19 +150,19 @@
 
 .card__title {
   font-size: 20px; /* X- Establecemos un tamaño fuente, porque asi lo pide la correccion automatica */
-  line-height: 28px; /* X- Establecemos una altura fuente, porque asi lo pide la correccion automatica */
+  /* line-height: 28px; /* X- Establecemos una altura fuente, porque asi lo pide la correccion automatica */
   margin: 0px; /* X- Quita el margen por defecto (Aunque estos valores los defina en .page)*/
 }
 
 .card__text {
   font-size: 16px; /* X- Establecemos un tamaño fuente, porque asi lo pide la correccion automatica (Aunque estos valores los defina en .page)*/
-  line-height: 20px; /* X- Establecemos una altura fuente, porque asi lo pide la correccion automatica (Aunque estos valores los defina en .page)*/
-  margin: 0px; /* X- Quita el margen por defecto (Aunque estos valores los defina en .page)*/
+  /* line-height: 20px; /* X- Establecemos una altura fuente, porque asi lo pide la correccion automatica (Aunque estos valores los defina en .page)*/
+  margin: 0; /* X- Quita el margen por defecto (Aunque estos valores los defina en .page)*/
 }
 
 .card__footer {
   font-size: 14px; /* X- Establecemos un tamaño fuente, porque asi lo pide la correccion automatica (Aunque estos valores los defina en .page)*/
-  line-height: 18px; /* X- Establecemos una altura fuente, porque asi lo pide la correccion automatica (Aunque estos valores los defina en .page)*/
-  margin-top: auto 0px 0px; /* P2-1.1 Organizamos el el contenido del pie de pagina (Y quitamos los margenes por defecto del resto, como lo indica la correccion automatica)*/
+  /* line-height: 18px; /* X- Establecemos una altura fuente, porque asi lo pide la correccion automatica (Aunque estos valores los defina en .page)*/
+  margin-top: auto; /* P2-1.1 Organizamos el el contenido del pie de pagina (Y quitamos los margenes por defecto del resto, como lo indica la correccion automatica)*/
   color: #838383; /* Retroalimentacion revision (Coincide con el header__address)*/
 }
