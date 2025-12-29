@@ -95,29 +95,26 @@
 }
 
 .staff {
-  /* padding-top: 68px; /* X- Añadimos padding superior (Coincide con los otros paddin) */
-  /* padding-bottom: 128; /* X- Añadimos padding inferior (Coincide con los otros paddin) */
+  padding-top: 80px; /* X- Añadimos padding superior (Coincide con los otros paddin) (Se cambia de 68px --> 80px)*/
+  padding-bottom: 148px; /* X- Añadimos padding inferior (Cambio 128px --> ) */
   background-image: url("../images/staff_picks_background.jpg"); /* P2-1.2 Seleccionamos la imagen de fondo */
   background-size: cover; /* P2-1.2 La imagen cubre todo el espacio*/
-  background-position: center; /* P2-1.2 Centramos la imagen*/
+  background-position: auto; /* P2-1.2 Centramos la imagen*/
+  background-repeat: no-repeat; /* P2-1.2 Evitamos que se repita el fondo*/
 }
 
 .staff__title {
   text-align: center; /* X- Centrar Texto */
   color: #ffffff; /* P2-0 Fuente color blanco */
-  /* font-size: 40px; /* X- Tamaño de la fuente */
-  font-weight: 400; /* X- Semi-negrita */
-  /* line-height: 46px; /* X- Establebecemos una altura que copincida con el resto del brief */
-  margin: 0; /* X- Quitamos los margenes por defecto */
+  font-size: 44px; /* X- Tamaño de la fuente (Se cambia de 40px --> 44px)*/
+  font-weight: 400; /* X- Semi-negrita (Correcto)*/
 }
 
 .staff__subtitle {
-  margin: 0; /* X- Elimina los margenes por defecto */
   margin-bottom: 68px; /* P2-0 Margen inferior de 68px */
   text-align: center; /* X- Centrar Texto */
   color: #ffffff; /* P2-0 Fuente color blanco */
-  font-size: 20px; /* X- Tamaño de la fuente */
-  /* line-height: 28px; /* X- Establebecemos una altura que copincida con el resto del brief */
+  font-size: 20px; /* X- Tamaño de la fuente (Correcto)*/
 }
 
 .staff__cards {
@@ -135,9 +132,8 @@
   width: 360px; /* P2-1.1 Ancho de la tarjeta */
   height: 420px; /*P2-1.1 Alto de la tarjeta */
   background-color: #ffffff; /*P2-0Fondo de las tarjetas*/
-  box-sizing: border-box; /* X- Evita que el padding se salga del contenedor */
-  /* border-radius: 2%; /* Comentario profesor- Redondeo de las tarjetas */
-  padding: 0; /* X- Eliminamos el padding por defecto */
+  box-sizing: border-box; /* X- Evita que el padding se salga del contenedor (Correcto)*/
+  border-radius: 1.5%; /* Comentario profesor- Redondeo de las tarjetas (Se cambia de 2 --> 1.5%)*/
 }
 
 .card__content {
@@ -150,19 +146,16 @@
 
 .card__title {
   font-size: 20px; /* X- Establecemos un tamaño fuente, porque asi lo pide la correccion automatica */
-  /* line-height: 28px; /* X- Establecemos una altura fuente, porque asi lo pide la correccion automatica */
   margin: 0px; /* X- Quita el margen por defecto (Aunque estos valores los defina en .page)*/
 }
 
 .card__text {
   font-size: 16px; /* X- Establecemos un tamaño fuente, porque asi lo pide la correccion automatica (Aunque estos valores los defina en .page)*/
-  /* line-height: 20px; /* X- Establecemos una altura fuente, porque asi lo pide la correccion automatica (Aunque estos valores los defina en .page)*/
-  margin: 0; /* X- Quita el margen por defecto (Aunque estos valores los defina en .page)*/
+  margin-top: 30px; /* X- Margen superor igual al padding del contenedo */
 }
 
 .card__footer {
-  font-size: 14px; /* X- Establecemos un tamaño fuente, porque asi lo pide la correccion automatica (Aunque estos valores los defina en .page)*/
-  /* line-height: 18px; /* X- Establecemos una altura fuente, porque asi lo pide la correccion automatica (Aunque estos valores los defina en .page)*/
-  margin-top: auto; /* P2-1.1 Organizamos el el contenido del pie de pagina (Y quitamos los margenes por defecto del resto, como lo indica la correccion automatica)*/
+  font-size: 14px; /* X- Establecemos un tamaño fuente, porque asi lo pide la correccion automatica (Correcto)*/
+  margin-top: auto; /* P2-1.1 Organizamos el el contenido del pie de pagina */
   color: #838383; /* Retroalimentacion revision (Coincide con el header__address)*/
 }
