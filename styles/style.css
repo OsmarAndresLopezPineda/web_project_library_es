@@ -132,7 +132,6 @@
   width: 360px; /* P2-1.1 Ancho de la tarjeta */
   height: 420px; /*P2-1.1 Alto de la tarjeta */
   background-color: #ffffff; /*P2-0Fondo de las tarjetas*/
-  box-sizing: border-box; /* X- Evita que el padding se salga del contenedor (Correcto)*/
   border-radius: 1.5%; /* Comentario profesor- Redondeo de las tarjetas (Se cambia de 2 --> 1.5%)*/
 }
 
@@ -288,4 +287,124 @@
   text-align: center;
   font-size: 14px;
   margin: 0;
+}
+
+/* Sprint 3-Parte 3-Seccion de Eventos */
+.membership {
+  padding: 100px 0 140px;
+  background-color: #057bf2;
+  color: #ffffff;
+}
+
+.membership__title {
+  max-width: 574px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 44px;
+  font-weight: 500;
+  line-height: 52px;
+}
+
+.membership__steps {
+  list-style-type: none;
+  padding: 0;
+  margin: 100px 0 0;
+  /* S3-P3-1.1 Agrega estilos */
+  display: flex; /* S3-P3-1.1 Activamos flexbox */
+  justify-content: center; /* S3-P3-1.1 Centramos las tarjetas */
+  gap: 40px; /* S3-P3-1.1 Separacion 40px entre items horizontal y vertical */
+}
+
+.step {
+  /* S3-P3-1.1 Agrega estilos */
+  flex-basis: 220px; /* S3-P3-1.1 Tamaño principal de los elementos */
+}
+
+.step__title {
+  margin: 0;
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+}
+
+.step__icon {
+  margin-left: 20px;
+}
+
+.step__description {
+  margin: 10px 0 0;
+}
+
+.footer {
+  box-sizing: border-box;
+  background-color: #1f1f1f;
+  padding: 60px 80px; /* S3-P3-XPadding General */
+}
+
+.footer__columns {
+  display: flex; /* S3-P3-X Declaramos flexbox */
+  align-items: flex-start; /* Inicia de izquierda a derecha */
+}
+
+.footer__column_content_hours {
+  margin-left: auto; /* Marhen Izquierdo auto */
+}
+
+.footer__column_content_social {
+  margin-left: 80px; /* Marhen Izquierdo de 80px */
+}
+
+.footer__logo {
+  width: 58px; /* S3-P3-2.2 Especifica el Ancho del logotipo y los iconos*/
+  height: 80px; /*S3-P3-2.2 Especifica el Alto del logotipo y los iconos*/
+}
+
+.footer__column-heading {
+  color: white;
+  font-size: 16px; /* S3-P3-2.1 Tamaño de fuente de 16px*/
+  line-height: 20px; /* S3-P3-2.1 Altura de linea de 20px*/
+  margin-bottom: 20px; /*S3-P3-2.2 Establecemos una separacion entre el titulo y los elementos de lista */
+}
+
+.footer__list {
+  /* El siguiente código elimina los estilos predeterminados del navegador para las listas */
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  /* S3-P3-2.2 Separacion entre los elementos de lista */
+  display: flex; /* Activamos flex-box */
+  flex-direction: column; /* Declaramos que sean columnas */
+  gap: 16px; /* Separacion de 16px */
+}
+
+.footer__list-item {
+  color: white;
+  font-size: 16px; /* S3-P3-2.1 Tamaño de fuente de 16px*/
+  line-height: 20px; /* S3-P3-2.1 Altura de linea de 20px*/
+}
+
+.footer__column-link {
+  color: white;
+  text-decoration: none;
+  font-size: 16px; /* S3-P3-2.1 Tamaño de fuente de 16px*/
+  line-height: 20px; /* S3-P3-2.1 Altura de linea de 20px*/
+  /* S3-P3-2.2-5 Separacion entre el Icono y el link de redes sociales */
+  display: inline-flex;
+  align-items: center; /* Alineacion centrada */
+  gap: 10px; /* Separación entre ícono y texto */
+}
+
+.footer__social-icon {
+  width: 16px; /* S3-P3-2.2 Especifica el Ancho del logotipo y los iconos*/
+  height: 16px; /*S3-P3-2.2 Especifica el Alto del logotipo y los iconos*/
+}
+
+.footer__copyright {
+  color: white;
+  font-size: 16px; /* S3-P3-2.1 Tamaño de fuente de 16px*/
+  line-height: 20px; /* S3-P3-2.1 Altura de linea de 20px*/
+  /* S3-P3-2.2-5 Separacion entre el el texto y el pie de pagina */
+  margin-top: 100px; /* Margen superior 100px*/
 }
